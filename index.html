@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Becoming"><meta name="theme-color" content="#F5F0E8">
+<title>A Year of Becoming</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;
+--ivory:#F5F0E8;--sand:#D8C8AE;--sage:#7C8061;--forest:#354638;--terra:#A66B54;--cocoa:#704B42;--char:#34332F;--gold:#B08D3E;
+--c-faith:#5C6143;--c-career:#354638;--c-finance:#63551F;--c-health:#486B5C;--c-learn:#8F5440;--c-travel:#4A677C;--c-people:#8A505A;--c-journal:#6E5E4F;
+--bg:var(--ivory);--card:#FFFCF7;--ink:var(--char);--mute:#66625A;--acc:var(--forest);--line:#DFD3C0;--soft:color-mix(in srgb,var(--acc) 14%,#F1E9DC);--shadow:0 1px 2px #34332f0f,0 8px 24px -14px #34332f40;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif}
+body[data-p=faith]{--acc:var(--c-faith)}body[data-p=career]{--acc:var(--c-career)}body[data-p=finance]{--acc:var(--c-finance)}body[data-p=health]{--acc:var(--c-health)}body[data-p=travel]{--acc:var(--c-travel)}body[data-p=people]{--acc:var(--c-people)}body[data-p=journal]{--acc:var(--c-journal)}body[data-p=goals]{--acc:var(--cocoa)}body[data-p=habits]{--acc:var(--c-faith)}body[data-p=plan]{--acc:var(--c-learn)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;padding-bottom:96px}
+h1,h2,h3,.num{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:.005em}h1{font-size:34px;line-height:1.15}h2{font-size:24px;margin:30px 0 10px;color:color-mix(in srgb,var(--acc) 80%,#000)}h3{font-size:20px}
+h2:before{content:"";display:block;width:28px;height:3px;background:var(--acc);border-radius:3px;margin-bottom:8px}.row h2{margin-top:30px}form h2:before{display:none}
+main{max-width:980px;margin:auto;padding:18px 16px;animation:in .25s}@keyframes in{from{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.card+.banner,.card+small+.banner{margin-top:12px}
+.banner{background:var(--acc);color:#FBF7F0;border-radius:22px;padding:22px 20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center}.banner svg{width:30px;height:30px;flex:none;color:var(--sand)}.banner small{color:#EFE6D6;letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.tiles{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;min-width:0;box-shadow:var(--shadow)}.grid>.card:not(button){border-top:3px solid var(--acc)}
+.tiles>.card:first-child:not(button){background:var(--acc);border-color:var(--acc);color:#FBF7F0}.tiles>.card:first-child:not(button) small{color:#F1E9DC}.tiles>.card:first-child:not(button) .num{color:#fff}.tiles>.card:first-child:not(button) .bar{background:#ffffff38}.tiles>.card:first-child:not(button) .bar i{background:var(--sand)}
+.num{font-size:34px;line-height:1.2;color:var(--acc)}small,.mute{color:var(--mute)}
+.bar{height:8px;background:var(--soft);border-radius:9px;margin:8px 0;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:9px;transition:width .4s}
+.area{text-align:left;border-radius:18px;background:color-mix(in srgb,var(--acc) 11%,#FFFCF7);border-color:color-mix(in srgb,var(--acc) 30%,#FFFCF7)}.area svg{width:24px;height:24px;color:var(--acc);display:block;margin-bottom:8px}.area b{display:block;font:600 17px/1.2 var(--serif);color:var(--ink);min-height:40px}
+button,.btn{font:inherit;font-weight:500;border:1px solid color-mix(in srgb,var(--acc) 45%,#FFFCF7);background:var(--card);color:var(--acc);border-radius:99px;padding:8px 16px;cursor:pointer;transition:background .2s,transform .1s}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pri{background:var(--acc);color:#FBF7F0;border-color:var(--acc)}[data-del]{color:#8C3B2E;border-color:#C99A8E}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}.tabs{display:flex;gap:6px;overflow-x:auto;margin:16px 0;padding-bottom:4px}.tabs button{white-space:nowrap}.tabs .on{background:var(--acc);border-color:var(--acc);color:#FBF7F0}
+label{display:block;font-size:13px;color:var(--mute);margin:8px 0}input,select,textarea{display:block;width:100%;font:16px system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px;margin-top:3px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc);flex:none;margin:0}.ck{display:flex;gap:12px;align-items:center;color:var(--ink);font-size:15px}label.card.ck:has(:checked){background:var(--soft);border-color:var(--acc)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;gap:2px;background:var(--forest);border-radius:22px 22px 0 0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));z-index:5;box-shadow:0 -8px 24px -16px #000}nav button{border:0;background:none;color:#E6DCC9;flex:1;max-width:110px;padding:6px 2px;font-size:12px;border-radius:16px}nav button svg{width:21px;height:21px;display:block;margin:0 auto 2px}nav button.on{background:var(--ivory);color:var(--forest)}
+.sheet{position:fixed;inset:0;background:#34332f80;z-index:10;display:flex;align-items:flex-end;justify-content:center}.sheet>div{background:var(--bg);width:100%;max-width:560px;max-height:90vh;overflow:auto;border-radius:24px 24px 0 0;padding:20px}
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:330px}.heat span{aspect-ratio:1;border-radius:8px;background:var(--soft);font-size:11px;display:grid;place-items:center}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:7px;border-bottom:1px solid var(--line);text-align:center}th{color:var(--acc)}td:first-child{text-align:left}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--mute);font-size:10px}p{white-space:pre-wrap}
+.donut{width:150px;height:150px;border-radius:50%;margin:4px auto 14px;-webkit-mask:radial-gradient(transparent 52%,#000 53%);mask:radial-gradient(transparent 52%,#000 53%)}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+main{padding-top:calc(18px + env(safe-area-inset-top))}
+</style></head><body>
+<main id="app"><h1>A Year of Becoming</h1><p class="mute">Opening your private space…</p></main><nav id="nav"></nav><div id="sheet"></div>
+<script src="supabase.js"></script><script src="config.js"></script><script src="app.js"></script></body></html>
